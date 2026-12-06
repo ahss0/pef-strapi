@@ -699,7 +699,14 @@ export interface ApiProfessorProfessor extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
-    carreira: Schema.Attribute.String;
+    carreira: Schema.Attribute.Enumeration<
+      [
+        'Professor Titular',
+        'Professor Associado',
+        'Professor Doutor',
+        'Professor Assistente',
+      ]
+    >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;

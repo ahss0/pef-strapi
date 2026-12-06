@@ -40,7 +40,13 @@
       ]
     },
     "carreira": {
-      "type": "string"
+      "type": "enumeration",
+      "enum": [
+        "Professor Titular",
+        "Professor Associado",
+        "Professor Doutor",
+        "Professor Assistente"
+      ]
     }
   }
 }
