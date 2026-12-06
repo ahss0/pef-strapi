@@ -38,6 +38,9 @@
         "videos",
         "audios"
       ]
+    },
+    "carreira": {
+      "type": "string"
     }
   }
 }
