@@ -47,6 +47,9 @@
         "Professor Doutor",
         "Professor Assistente"
       ]
+    },
+    "desativado": {
+      "type": "boolean"
     }
   }
 }

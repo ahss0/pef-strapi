@@ -710,6 +710,7 @@ export interface ApiProfessorProfessor extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    desativado: Schema.Attribute.Boolean;
     email: Schema.Attribute.Email;
     foto: Schema.Attribute.Media<
       'images' | 'files' | 'videos' | 'audios',
